@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+    padding: 30px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.selects {
+    display: flex;
+    gap: 10px;
+}
+
+select,
+input {
+    padding: 12px;
+    font-size: 17px;
+    border: 1px solid #888;
+    border-radius: 5px;
+    background-color: white;
+}
+
+select {
+    min-width: 150px;
+}
+
+.inputs {
+    display: flex;
+    gap: 10px;
+}
+
+.inputs input:first-child {
+    flex: 2;
+    min-width: 0;
+}
+
+.inputs input:last-child {
+    flex: 1;
+    min-width: 0;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 17px;
+    cursor: pointer;
+    border: 1px solid #777;
+    border-radius: 5px;
+    background-color: #eeeeee;
+    width: fit-content;
+}
+
+button:hover {
+    background-color: #dddddd;
+}
+
+.summary {
+    margin-top: 30px;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.negative {
+    color: crimson;
+}
+
+.positive {
+    color: green;
+}
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+#list {
+    list-style: none;
+}
+
+#list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.delete-button {
+    color: white;
+    background-color: crimson;
+    border: none;
+    font-size: 14px;
+}
+
+.delete-button:hover {
+    background-color: darkred;
+}
+
+#categoryTotals p {
+    padding: 8px 0;
+}
+
+@media (max-width: 550px) {
+
+    body {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .inputs {
+        flex-direction: column;
+    }
+
+    .inputs input {
+        width: 100%;
+    }
+
+    .summary {
+        font-size: 17px;
+    }
+}

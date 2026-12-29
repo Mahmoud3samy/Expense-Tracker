@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>💰 Expense Tracker</h1>
+
+        <div class="form">
+
+            <div class="selects">
+
+                <select id="type">
+                    <option value="expense">Expense</option>
+                    <option value="income">Income</option>
+                </select>
+
+                <select id="category">
+                    <option value="Food">Food</option>
+                </select>
+
+            </div>
+
+            <div class="inputs">
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Title"
+                >
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Amount"
+                    min="0"
+                    step="any"
+                >
+
+            </div>
+
+            <button id="add">Add</button>
+
+        </div>
+
+        <div class="summary" id="sum">
+            Income: 0 · Spent: 0 · Balance: 0
+        </div>
+
+        <h2>Transactions</h2>
+
+        <ul id="list"></ul>
+
+        <h2>Expenses By Category</h2>
+
+        <div id="categoryTotals"></div>
+
+    </main>
+
+    <script type="module" src="./dist/main.js"></script>
+
+</body>
+
+</html>
